@@ -1,1 +1,1 @@
-![Customer Use Case](Team5_COMP313-001_SoftwareDevelopment2/images/use.png)
+![Customer Use Case](https://github.com/Sagar2693/Team5_COMP313-001_SoftwareDevelopment2/blob/master/images/use.png)
