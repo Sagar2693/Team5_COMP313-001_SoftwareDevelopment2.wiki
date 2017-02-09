@@ -1,1 +1,4 @@
 ![Admin Use case](https://github.com/Sagar2693/Team5_COMP313-001_SoftwareDevelopment2/blob/master/images/1.PNG)![Admin Interacts with Database](https://github.com/Sagar2693/Team5_COMP313-001_SoftwareDevelopment2/blob/master/images/2.PNG)
+![Admin removes books from database](https://github.com/Sagar2693/Team5_COMP313-001_SoftwareDevelopment2/blob/master/images/3.PNG)
+![Admin updates books into database](https://github.com/Sagar2693/Team5_COMP313-001_SoftwareDevelopment2/blob/master/images/4.PNG)
+![Customer updates account](https://github.com/Sagar2693/Team5_COMP313-001_SoftwareDevelopment2/blob/master/images/8.PNG)
